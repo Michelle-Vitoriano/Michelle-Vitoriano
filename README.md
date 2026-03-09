@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello! 👋
 
-<!--
-**Michelle-Vitoriano/Michelle-Vitoriano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Michelle, a Software Development student focused on Full-Stack Web Development.
 
-Here are some ideas to get you started:
+## 🚀 Technologies
+- JavaScript
+- React
+- Node.js
+- HTML & CSS
+- MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently learning
+- Full-Stack Web Development
+- API development with Node.js
+
+## 💻 Projects
+Check out my repositories to see the projects I've been building.
+
+## 📫 Contact
+LinkedIn: www.linkedin.com/in/michelle-vitoriano
